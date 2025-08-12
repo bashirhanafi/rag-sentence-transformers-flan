@@ -5,7 +5,7 @@ This project implements a simple document retrieval API using Sentence Transform
 Project Structure:
 ```
 .
-├── documents/                                 # Folder for PDFs
+├── documents/                                 
 │   └── Clark - ELECTRA PRE-TRAINING TEXT ENCODERS.pdf
 ├── model_with_generation.py
 ├── model_without_generation.py                                    
